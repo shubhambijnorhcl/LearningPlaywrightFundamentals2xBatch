@@ -1,0 +1,2 @@
+# LearningPlaywrightFundamentals2xBatch
+Learning Playwright structure
